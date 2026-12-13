@@ -12,9 +12,11 @@ I work across **software development, artificial intelligence, and automation**.
 
 My work spans **Java and Spring Boot**, **Python**, and music technology. I distinguish publicly inspectable code from AI-assisted prototypes and integrations that have not yet been validated in real-world use.
 
-**Brasília, Brazil** · Computer Science undergraduate at **UDF** (expected graduation: Dec 2027) · Interested in **internships, junior roles, and remote collaboration**, including international opportunities.
+**Brasília, Brazil** · Computer Science undergraduate at **UDF** (expected graduation: Dec 2027) · Technology intern working on software development, automation, integrations, and applied AI for organizational processes.
 
-[**Public code**](#selected-work) · [**AI experiments**](#ai-development-experiments) · [LinkedIn](https://www.linkedin.com/in/kelwinfeitosa/) · [Email](mailto:kelwinfeitosa@gmail.com) · [**Português**](./README.md)
+Interested in academic collaboration, research projects, and remote professional opportunities, including international collaboration.
+
+[**Public code**](#selected-work) · [**Research and music**](#music-and-computing) · [Lattes CV](https://lattes.cnpq.br/5929738442201945) · [ORCID](https://orcid.org/0009-0007-4579-0519) · [LinkedIn](https://www.linkedin.com/in/kelwinfeitosa/) · [**Português**](./README.md)
 
 ---
 
@@ -120,11 +122,17 @@ I care about **why** an engineering decision works. With AI-generated code, that
 
 ## Music and computing
 
-I completed formal training in **concert flute at the Escola de Música de Brasília**. That background informs the questions I explore in music computing: score reading, **MusicXML**, optical music recognition, and music education. **FluteOMR** is an experiment at that intersection.
+My formal training in **concert flute at the Escola de Música de Brasília** connects my musical practice with computer science.
+
+**Research in development:** computational estimation of the technical demands of flute scores, using MusicXML, musical feature extraction, mathematical modeling, and machine learning methods. The aim is to investigate ways of representing and assessing instrumental difficulty; validated scientific results and publications on this research are not yet claimed.
+
+[FluteOMR](https://github.com/kelwin-feitosa/FluteOMR) is a separate experimental optical music recognition project. I also have experience with academic technology development projects at LabTech/UDF, including room reservation systems and institutional repositories.
+
+**Academic profiles:** [Lattes CV](https://lattes.cnpq.br/5929738442201945) · [ORCID](https://orcid.org/0009-0007-4579-0519).
 
 ## Get in touch
 
-I'm interested in early-career opportunities involving **software development, applied AI, automation, backend engineering, and MusicTech**.
+I'm interested in collaboration involving **software development, applied AI, automation, backend engineering, and MusicTech**, as well as research collaboration in music computing and related fields.
 
 **[LinkedIn](https://www.linkedin.com/in/kelwinfeitosa/)** · **[Email](mailto:kelwinfeitosa@gmail.com)** · **[Browse public repositories](https://github.com/kelwin-feitosa?tab=repositories)**
 

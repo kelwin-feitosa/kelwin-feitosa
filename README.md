@@ -12,9 +12,11 @@ Trabalho com **desenvolvimento de software, inteligência artificial e automaç�
 
 Combino **Java e Spring Boot**, **Python** e interesse em computação musical. Distingo código publicamente verificável, protótipos conduzidos com IA e funcionalidades ainda não homologadas.
 
-**Brasília, Brasil** · Ciência da Computação na **UDF** (conclusão prevista para dez/2027) · Interesse em **estágios, vagas júnior e colaboração remota**, inclusive internacional.
+**Brasília, Brasil** · Graduando em Ciência da Computação na **UDF** (conclusão prevista para dez/2027) · Estagiário de tecnologia, com atuação em desenvolvimento, automação, integrações e IA aplicada a processos organizacionais.
 
-[**Código público**](#projetos-em-destaque) · [**Experimentos com IA**](#experimentos-com-ia) · [LinkedIn](https://www.linkedin.com/in/kelwinfeitosa/) · [E-mail](mailto:kelwinfeitosa@gmail.com) · [**Read in English**](./README.en.md)
+Interesse em colaboração acadêmica, projetos de pesquisa e oportunidades profissionais remotas, inclusive internacionais.
+
+[**Código público**](#projetos-em-destaque) · [**Pesquisa e música**](#música-e-computação) · [Currículo Lattes](https://lattes.cnpq.br/5929738442201945) · [ORCID](https://orcid.org/0009-0007-4579-0519) · [LinkedIn](https://www.linkedin.com/in/kelwinfeitosa/) · [**Read in English**](./README.en.md)
 
 ---
 
@@ -120,11 +122,17 @@ Procuro entender **por que** uma decisão técnica funciona. Em desenvolvimento 
 
 ## Música e computação
 
-Sou formado em **flauta transversal pela Escola de Música de Brasília**. Essa experiência orienta as perguntas que exploro em computação musical: leitura de partituras, **MusicXML**, reconhecimento óptico e educação musical. O **FluteOMR** é um experimento nessa interseção.
+Minha formação em **flauta transversal pela Escola de Música de Brasília** aproxima minha prática musical da Ciência da Computação.
+
+**Linha de investigação em desenvolvimento:** estimativa computacional da exigência técnica de partituras para flauta transversal, a partir de MusicXML, extração de características musicais, modelagem matemática e métodos de aprendizado de máquina. O objetivo é investigar formas de representar e avaliar a dificuldade instrumental; ainda não apresento resultados científicos validados ou publicações sobre essa pesquisa.
+
+O [FluteOMR](https://github.com/kelwin-feitosa/FluteOMR) é um projeto experimental distinto, voltado ao reconhecimento óptico de partituras. Também tenho experiência em projetos acadêmicos de desenvolvimento tecnológico na LabTech/UDF, incluindo sistemas de reserva de salas e repositórios institucionais.
+
+**Perfis acadêmicos:** [Currículo Lattes](https://lattes.cnpq.br/5929738442201945) · [ORCID](https://orcid.org/0009-0007-4579-0519).
 
 ## Contato
 
-Tenho interesse em colaborar com equipes de **desenvolvimento, IA aplicada, automação, backend e MusicTech**, em oportunidades de início de carreira.
+Tenho interesse em colaborar com equipes de **desenvolvimento, IA aplicada, automação, backend e MusicTech**, e com pesquisadores em computação musical e áreas relacionadas.
 
 **[LinkedIn](https://www.linkedin.com/in/kelwinfeitosa/)** · **[E-mail](mailto:kelwinfeitosa@gmail.com)** · **[Todos os repositórios públicos](https://github.com/kelwin-feitosa?tab=repositories)**
 
